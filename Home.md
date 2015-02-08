@@ -3,7 +3,7 @@
 ## Instructions for players
 ###-Bug reports should be as detailed as possible, including instructions on how to reproduce the bug. 
 ###-If you comment on an active Pull Request, make sure your comment is concise and to the point. No single-word 'lol' comments please.
-###-Players are welcome to participate in the development of this fork and submit their own Pull Requests. If the work you are submitting is new features or affects balance, it is strongly recommended you get approval/traction for it before starting the actual coding from our forums.
+###-Players are welcome to participate in the development of this fork and submit their own Pull Requests. If the work you are submitting is new features or affects balance, it is strongly recommended you get approval/traction for it from our forums before starting the actual coding.
 
 ## Instructions for coders
 ###-Do not push directly to the repo, always make a pull request.
