@@ -11,6 +11,7 @@
 - Your commits should be atomic. Make one commit for each distinct change, so if a part of a PR need to be removed/change, you can simply modify that single commit.
 - Please tag your PRs appropriately. [BALANCE], [BUGFIX], [FEATURE].
 - Please document and explain your PRs thoroughly. What each commit changes and why. We do not want to have to read all of your commit names to figure out what your PR is about.
+- Make sure to use the mapmerge tools on all map edits. PRs that contain edits that don't use the mapmerge tool will be automatically denied.
 
 ## Instructions for maintainers
 - Do not self-merge. A different maintainer needs to review your PR, no matter how trivial. This is to ensure quality.
