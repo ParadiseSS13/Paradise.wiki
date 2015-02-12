@@ -17,4 +17,4 @@
 - Bugfix PRs can be merged as soon as reviewed.
 - The shortest waiting period for -any- feature or balance altering PR is 24 hours, to allow other coders and the community time to discuss the proposed changes.
 - If the discussion is active or the change is controversial, the PR is to be put on hold until a consensus is achieved.
-- The maintainers are responsible for properly tagging PRs.
+- The maintainers are responsible for properly tagging PRs and issues. 
