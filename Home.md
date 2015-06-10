@@ -10,7 +10,7 @@
 - Your pull requests should be atomic. Balance changes, bug fixes and new features should all be in separate pull requests.
 - Your commits should be atomic. Make one commit for each distinct change, so if a part of a PR need to be removed/change, you can simply modify that single commit.
 - Please document and explain your pull requests thoroughly. What each commit changes and why. We do not want to have to read all of your commit names to figure out what your PR is about.
-- Make sure to use the mapmerge tools on all map edits to the primary map file. Pull requests that contain edits that don't use the mapmerge tool will be automatically denied, unless explicit permission was given. 
+- Make sure to use the mapmerge tools on all map edits to the primary map files. Pull requests that contain edits that don't use the mapmerge tool will be automatically denied, unless explicit permission was given. 
 
 ## Instructions for maintainers
 - Do not self-merge. A different maintainer needs to review your pull request , no matter how trivial. This is to ensure quality.
