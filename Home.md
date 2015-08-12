@@ -13,7 +13,7 @@
 - Make sure to use the mapmerge tools on all map edits to the primary map files. Pull requests that contain edits that don't use the mapmerge tool will be automatically denied, unless explicit permission was given. 
 
 ## Instructions for maintainers
-- Do not self-merge. A different maintainer needs to review your pull request , no matter how trivial. This is to ensure quality.
+- Do not self-merge. A different maintainer needs to review your pull request, no matter how trivial. This is to ensure quality.
 - Wait for the Travis build to complete. If it fails, the pull request may only be merged if there's a good reason.
 - Bugfix and refactor pull requests can be merged as soon as reviewed.
 - The shortest waiting period for -any- feature or balance altering pull request is 24 hours, to allow other coders and the community time to discuss the proposed changes.
