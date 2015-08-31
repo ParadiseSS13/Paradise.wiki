@@ -9,7 +9,7 @@
 - Do not push directly to the repository, always make a pull request.
 - Your pull requests should be atomic. Balance changes, bug fixes and new features should all be in separate pull requests.
 - Your commits should be atomic. Make one commit for each distinct change, so if a part of a PR need to be removed/change, you can simply modify that single commit.
-- Please document and explain your pull requests thoroughly. What each commit changes and why. We do not want to have to read all of your commit names to figure out what your PR is about.
+- Please document and explain your pull requests thoroughly. What each commit changes and why. We do not want to have to read all of your commit names to figure out what your pull request is about.
 - Make sure to use the mapmerge tools on all map edits to the primary map files. Pull requests that contain edits that don't use the mapmerge tool will be automatically denied, unless explicit permission was given. 
 
 ## Instructions for maintainers
@@ -17,5 +17,5 @@
 - Wait for the Travis build to complete. If it fails, the pull request may only be merged if there's a good reason.
 - Bugfix and refactor pull requests can be merged as soon as reviewed.
 - The shortest waiting period for -any- feature or balance altering pull request is 24 hours, to allow other coders and the community time to discuss the proposed changes.
-- If the discussion is active or the change is controversial, the PR is to be put on hold until a consensus is achieved.
+- If the discussion is active or the change is controversial, the pull request is to be put on hold until a consensus is achieved.
 - The maintainers are responsible for properly tagging pull requests and issues. 
