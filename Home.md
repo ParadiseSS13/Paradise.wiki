@@ -1,3 +1,4 @@
+FOX IS A BUTT
 # Instructions on using the Paradise Github
 
 ## Instructions for players
