@@ -12,7 +12,7 @@
 - Please document and explain your pull requests thoroughly. What each commit changes and why. We do not want to have to read all of your commit names to figure out what your pull request is about.
 - Make sure to use the mapmerge tools on all map edits to the primary map files. Pull requests that contain edits that don't use the mapmerge tool will be automatically denied, unless explicit permission was given. 
 - Any pull request that is not solely composed of fixes or non gameplay-affecting refactors must have a changelog. See [here](https://github.com/ParadiseSS13/Paradise/blob/master/html/changelogs/__CHANGELOG_README.txt) for further instructions, and [here](https://github.com/ParadiseSS13/Paradise/blob/master/html/changelogs/example.yml) for an example changelog.
-- Any type paths MUST use absolute pathing unless the file you are working in primarily utilizes relative pathing.
+- Any type and proc paths MUST use absolute pathing unless the file you are working in primarily utilizes relative pathing.
 - PRs should not have any merge commits except in the case of fixing merge conflicts for an existing PR. Use `git rebase` or `git reset` to update your branches, not `git pull`.
 
 ## Instructions for maintainers
