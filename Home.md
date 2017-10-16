@@ -22,3 +22,4 @@
 - The shortest waiting period for -any- feature or balance altering pull request is 24 hours, to allow other coders and the community time to discuss the proposed changes.
 - If the discussion is active or the change is controversial, the pull request is to be put on hold until a consensus is achieved.
 - The maintainers are responsible for properly tagging pull requests and issues. 
+- Please note, manually merging pull requests must follow the instructions specifically, or GitHub will not mark the pull request as merged.
